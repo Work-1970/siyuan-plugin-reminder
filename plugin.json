@@ -1,0 +1,43 @@
+{
+  "name": "siyuan-plugin-reminder",
+  "author": "Vanessa",
+  "url": "https://github.com/work-1970/siyuan-plugin-reminder",
+  "version": "1.0.0",
+  "minAppVersion": "3.7.0",
+  "kernels": [
+    "all"
+  ],
+  "backends": [
+    "all"
+  ],
+  "frontends": [
+    "all"
+  ],
+  "disabledInPublish": false,
+  "displayName": {
+    "default": "Reminder",
+    "zh-CN": "提醒"
+  },
+  "description": {
+    "default": "Set reminders with comprehensive data collection for SiYuan notes",
+    "zh-CN": "为思源笔记设置提醒，支持全面数据采集"
+  },
+  "readme": {
+    "default": "README.md",
+    "zh-CN": "README.zh-CN.md"
+  },
+  "funding": {
+    "openCollective": "",
+    "patreon": "",
+    "github": "",
+    "custom": [
+      "https://github.com/work-1970"
+    ]
+  },
+  "keywords": [
+    "reminder",
+    "提醒",
+    "notification",
+    "通知"
+  ]
+}
